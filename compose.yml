@@ -1,0 +1,11 @@
+services:
+  backend:
+   build: ./backend # to specify specific docker file in folder, - context: ./backend -dockerfile: Dockerfilefrontend
+   ports:
+     - "8000:8000"
+  frontend:
+    build: ./frontend
+    ports:
+     - "80:80"
+  redis:
+    image: redis:latest #pulling image not building
